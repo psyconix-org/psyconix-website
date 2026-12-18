@@ -836,4 +836,794 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#domains" onclick="closeMobileMenu()">Research</a>
+      <a href="#publications" onclick="closeMobileMenu()">Publications</a>
+      <a href="#values" onclick="closeMobileMenu()">About</a>
+      <a href="#vision" onclick="closeMobileMenu()">Programs</a>
+      <a href="#community" onclick="closeMobileMenu()">Community</a>
+      <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+      <a href="#domains" class="btn-primary" onclick="closeMobileMenu()">Explore Research</a>
+    </div>
+  </header>
+
+  <!-- Section 1: Science in Motion (Live Simulations) -->
+  <section class="container">
+    <span class="section-eyebrow">Science in Motion</span>
+    <h1 class="section-title">The Universe, Alive</h1>
+    <p class="section-desc">
+      From subatomic particles to planetary systems — the phenomena we study, rendered in real-time motion. Every frame is a reminder of why this work matters.
+    </p>
+
+    <div class="live-grid">
+      <!-- 01 Atomic Motion -->
+      <div class="live-card">
+        <canvas id="canvasAtom"></canvas>
+        <div class="live-card-top">
+          <span class="live-badge"><span class="live-dot"></span> LIVE</span>
+          <span class="card-num">01</span>
+        </div>
+        <div class="live-card-bottom">
+          <div class="live-sub">Electrons, Protons & Neutrons in Quantum Orbit</div>
+          <div class="live-title">Atomic Motion</div>
+          <div class="live-underline"></div>
+        </div>
+      </div>
+
+      <!-- 02 DNA Helix -->
+      <div class="live-card">
+        <canvas id="canvasDNA"></canvas>
+        <div class="live-card-top">
+          <span class="live-badge"><span class="live-dot"></span> LIVE</span>
+          <span class="card-num">02</span>
+        </div>
+        <div class="live-card-bottom">
+          <div class="live-sub">The Double Helix — Blueprint of All Life</div>
+          <div class="live-title">DNA Helix</div>
+          <div class="live-underline"></div>
+        </div>
+      </div>
+
+      <!-- 03 Neural Network -->
+      <div class="live-card">
+        <canvas id="canvasNeural"></canvas>
+        <div class="live-card-top">
+          <span class="live-badge"><span class="live-dot"></span> LIVE</span>
+          <span class="card-num">03</span>
+        </div>
+        <div class="live-card-bottom">
+          <div class="live-sub">Artificial Intelligence Learning in Real Time</div>
+          <div class="live-title">Neural Network</div>
+          <div class="live-underline"></div>
+        </div>
+      </div>
+
+      <!-- 04 Our Planet -->
+      <div class="live-card">
+        <canvas id="canvasEarth"></canvas>
+        <div class="live-card-top">
+          <span class="live-badge"><span class="live-dot"></span> LIVE</span>
+          <span class="card-num">04</span>
+        </div>
+        <div class="live-card-bottom">
+          <div class="live-sub">Earth — The Home We Are Committed to Protect</div>
+          <div class="live-title">Our Planet</div>
+          <div class="live-underline"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Seven Domains, One Mission -->
+  <section id="domains" class="container">
+    <span class="section-eyebrow">Fields of Inquiry</span>
+    <h2 class="section-title">Seven Domains, One Mission</h2>
+    <p class="section-desc">
+      Each field of research is a lens through which we examine the world — and a tool for making it better for every living being that calls this planet home.
+    </p>
+
+    <div class="domains-grid">
+      <!-- 01 Quantum Physics -->
+      <div class="domain-card domain-featured" onclick="openDomainModal('quantum')">
+        <div class="domain-bg" style="background: radial-gradient(circle at 20% 50%, #0ea5e9 0%, #0369a1 35%, #060d18 85%);"></div>
+        <div class="domain-overlay"></div>
+        <div class="domain-content"><span class="card-num">01</span></div>
+        <div class="domain-content">
+          <h3 class="domain-title">Quantum Physics</h3>
+          <p class="domain-snippet">The fabric of reality — wave-particle duality, entanglement, and universal interconnection.</p>
+          <span class="domain-link">Explore →</span>
+        </div>
+      </div>
+
+      <!-- 02 Artificial Intelligence -->
+      <div class="domain-card" onclick="openDomainModal('ai')">
+        <div class="domain-bg" style="background: radial-gradient(circle at 70% 30%, #8b5cf6 0%, #3b0764 55%, #060d18 100%);"></div>
+        <div class="domain-overlay"></div>
+        <div class="domain-content"><span class="card-num">02</span></div>
+        <div class="domain-content">
+          <h3 class="domain-title">Artificial Intelligence</h3>
+          <p class="domain-snippet">Ethical intelligence for human and ecological welfare — open, inspectable, compassionate.</p>
+        </div>
+      </div>
+
+      <!-- 03 Biotechnology -->
+      <div class="domain-card" onclick="openDomainModal('biotech')">
+        <div class="domain-bg" style="background: radial-gradient(circle at 50% 40%, #dc2626 0%, #450a0a 60%, #060d18 100%);"></div>
+        <div class="domain-overlay"></div>
+        <div class="domain-content"><span class="card-num">03</span></div>
+        <div class="domain-content">
+          <h3 class="domain-title">Biotechnology</h3>
+          <p class="domain-snippet">Non-violent, life-affirming science rooted in bioethics and respect for every organism.</p>
+        </div>
+      </div>
+
+      <!-- 04 Climate Science -->
+      <div class="domain-card" onclick="openDomainModal('climate')">
+        <div class="domain-bg" style="background: linear-gradient(160deg, #334155 0%, #0284c7 50%, #060d18 100%);"></div>
+        <div class="domain-overlay"></div>
+        <div class="domain-content"><span class="card-num">04</span></div>
+        <div class="domain-content">
+          <h3 class="domain-title">Climate Science</h3>
+          <p class="domain-snippet">Restoring Earth's air, water, and balance through open observation and stewardship.</p>
+        </div>
+      </div>
+
+      <!-- 05 Biodiversity -->
+      <div class="domain-card" onclick="openDomainModal('biodiversity')">
+        <div class="domain-bg" style="background: radial-gradient(circle at 40% 50%, #15803d 0%, #ca8a04 45%, #060d18 95%);"></div>
+        <div class="domain-overlay"></div>
+        <div class="domain-content"><span class="card-num">05</span></div>
+        <div class="domain-content">
+          <h3 class="domain-title">Biodiversity</h3>
+          <p class="domain-snippet">Protecting animals, birds, insects, and every creature in our shared living family.</p>
+        </div>
+      </div>
+
+      <!-- 06 Human Biology -->
+      <div class="domain-card" onclick="openDomainModal('biology')">
+        <div class="domain-bg" style="background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 70%);"></div>
+        <div class="domain-overlay"></div>
+        <div class="domain-content"><span class="card-num">06</span></div>
+        <div class="domain-content">
+          <h3 class="domain-title">Human Biology</h3>
+          <p class="domain-snippet">Understanding life, health, and inner balance — physiology, nutrition, and mental stillness.</p>
+        </div>
+      </div>
+
+      <!-- 07 Social Impact -->
+      <div class="domain-card wide-mobile" onclick="openDomainModal('social')">
+        <div class="domain-bg" style="background: linear-gradient(180deg, #38bdf8 0%, #1e3a8a 65%, #060d18 100%);"></div>
+        <div class="domain-overlay"></div>
+        <div class="domain-content"><span class="card-num">07</span></div>
+        <div class="domain-content">
+          <h3 class="domain-title">Social Impact</h3>
+          <p class="domain-snippet">Selfless service, unity, and dignified living — science in direct service of humanity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Open Access & Core Values -->
+  <section id="publications" class="open-access-box">
+    <div class="container" style="padding-top: 1rem; padding-bottom: 1rem;">
+      <span class="section-eyebrow">Open Access</span>
+      <h2 class="section-title">Latest from the Lab</h2>
+      <p class="section-desc" style="margin: 0 auto;">
+        Research notes, articles, and announcements — freely available to every curious mind.
+      </p>
+      <p class="section-desc" style="margin: 1rem auto 0;">
+        We charge no fees for our publications. We seek no commercial advantage from our discoveries.
+      </p>
+      <p class="open-access-quote">
+        Our only currency is knowledge freely given. Our only measure of success is a world that is more just, more compassionate, and more alive than the one we found.
+      </p>
+      <div class="pill-tags">
+        <span>100% Open Access</span>
+        <span>Zero Paywalls</span>
+        <span>Non-Commercial</span>
+        <span>Community Governed</span>
+        <span>Free Forever</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="values" class="container">
+    <div class="cards-2col">
+      <div class="info-card">
+        <div class="card-header-row">
+          <div class="icon-box icon-pink">♡</div>
+        </div>
+        <h3>Humanity First</h3>
+        <p>Every research project, every publication, every line of code we write is in service of human beings — all of them, everywhere, regardless of nationality, wealth, or background.</p>
+      </div>
+
+      <div class="info-card">
+        <div class="card-header-row">
+          <div class="icon-box icon-teal">🍃</div>
+        </div>
+        <h3>All Living Beings</h3>
+        <p>Our circle of care extends beyond humanity. Animals, birds, insects, and every creature that breathes and feels — their welfare is inseparable from ours. We research and advocate for a world where all life is respected.</p>
+      </div>
+
+      <div class="info-card">
+        <div class="card-header-row">
+          <div class="icon-box icon-indigo">🌐</div>
+        </div>
+        <h3>Nature &amp; the Planet</h3>
+        <p>The Earth is not a resource to be consumed — it is a living system of which we are a part. We study it, protect it, and speak for it. Every ecosystem we preserve is a gift to every generation that follows.</p>
+      </div>
+
+      <div class="info-card">
+        <div class="card-header-row">
+          <div class="icon-box icon-gold">☆</div>
+        </div>
+        <h3>Selfless Love &amp; Harmony</h3>
+        <p>We believe the deepest purpose of science is to help us live together better — with one another, with other species, and with the planet. Our work is guided not by profit, but by love: unconditional, selfless, and universal.</p>
+      </div>
+    </div>
+
+    <!-- Every Life Matters Banner -->
+    <div class="nature-banner">
+      <span class="section-eyebrow" style="color: #fbbf24;">Every Life Matters</span>
+      <h3>Science in service of all creatures — great and small.</h3>
+      <p>From the smallest insect to the largest whale, every living being shares this planet with us. Our research reflects a deep commitment to their flourishing — not just ours.</p>
+    </div>
+  </section>
+
+  <!-- Section 4: Beyond Research — A Living Mission -->
+  <section id="vision" class="container text-center">
+    <span class="section-eyebrow">Our Vision for the World</span>
+    <h2 class="section-title">Beyond Research — A Living Mission</h2>
+    <p class="section-desc">
+      Psyconix is not only a research foundation. We envision a world where science serves every living being — through physical centers, open shelters, and free nourishment for all.
+    </p>
+
+    <div class="cards-2col" style="text-align: left;">
+      <div class="info-card">
+        <div class="card-header-row">
+          <div class="icon-box icon-teal">🔬</div>
+          <span class="status-badge status-planning">In Planning</span>
+        </div>
+        <h3>Physical Research Centers</h3>
+        <p>We are building open, accessible research centers in cities and rural areas — spaces where scientists, students, and curious minds can collaborate without barriers of cost or credential.</p>
+      </div>
+
+      <div class="info-card">
+        <div class="card-header-row">
+          <div class="icon-box icon-indigo">🏠</div>
+          <span class="status-badge status-vision">In Vision</span>
+        </div>
+        <h3>Shelter for All</h3>
+        <p>Every human being deserves a safe place to rest. Psyconix envisions community shelters — warm, dignified, and free — for those without a home, especially in harsh seasons.</p>
+      </div>
+
+      <div class="info-card">
+        <div class="card-header-row">
+          <div class="icon-box icon-teal">🌱</div>
+          <span class="status-badge status-vision">In Vision</span>
+        </div>
+        <h3>Free Food for Everyone</h3>
+        <p>No one should go hungry. We plan community kitchens and food distribution networks — rooted in compassion, not charity — serving nutritious meals to anyone who needs them.</p>
+      </div>
+
+      <div class="info-card">
+        <div class="card-header-row">
+          <div class="icon-box icon-teal">📖</div>
+          <span class="status-badge status-active">Active</span>
+        </div>
+        <h3>Open Education</h3>
+        <p>Knowledge must be free. We are committed to publishing all research openly, building free learning programs, and making science accessible to every child and adult on Earth.</p>
+      </div>
+    </div>
+
+    <!-- Founder Quote -->
+    <div class="quote-box">
+      <div class="quote-mark">“</div>
+      <p class="quote-text">
+        Science without compassion is incomplete. We exist to close that gap — one center, one meal, one discovery at a time.
+      </p>
+      <div class="quote-author">Ravi Kumar</div>
+      <div class="quote-role">Founder, Psyconix Research Foundation</div>
+    </div>
+
+    <div style="margin-top: 2rem;">
+      <button class="btn-primary btn-pill" onclick="openJoinModal()">Join Our Mission →</button>
+    </div>
+  </section>
+
+  <!-- Section 5: Connect With Us -->
+  <section id="community" class="container text-center">
+    <span class="section-eyebrow">Get In Touch</span>
+    <h2 class="section-title">Connect With Us</h2>
+
+    <div class="social-pills">
+      <a href="https://github.com/psyconix_org1" target="_blank" rel="noopener" class="social-pill">GitHub</a>
+      <a href="mailto:help@psyconix.org" class="social-pill">Email</a>
+      <a href="#contact" class="social-pill">LinkedIn</a>
+      <a href="#contact" class="social-pill">Instagram</a>
+      <a href="#contact" class="social-pill">Facebook</a>
+      <a href="#contact" class="social-pill">YouTube</a>
+    </div>
+
+    <div class="location-line">📍 Patna, Bihar — 800001, India</div>
+
+    <button class="btn-primary" style="padding: 0.8rem 2rem; font-size: 0.95rem;" onclick="openJoinModal()">
+      Join the Community — Free
+    </button>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="brand" style="margin-bottom: 1rem;">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8">
+            <ellipse cx="18" cy="18" rx="14" ry="6" transform="rotate(30 18 18)" />
+            <ellipse cx="18" cy="18" rx="14" ry="6" transform="rotate(-30 18 18)" />
+            <ellipse cx="18" cy="18" rx="14" ry="6" transform="rotate(90 18 18)" />
+            <circle cx="18" cy="18" r="2.5" fill="#14b8a6" stroke="none" />
+          </svg>
+          <div>
+            PSYCONIX
+            <span class="brand-sub">RESEARCH FOUNDATION</span>
+          </div>
+        </a>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; max-width: 340px; margin-bottom: 1rem;">
+          Open, Free, and Dedicated to Humanity, All Living Beings, and the Living Earth.
+        </p>
+        <p style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 0.45rem;">
+          📍 Patna, Bihar — India 800001
+        </p>
+        <p style="font-size: 0.85rem;">
+          <a href="mailto:help@psyconix.org" style="color: var(--accent-teal);">24/7 Help: help@psyconix.org</a>
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#domains">Research</a></li>
+          <li><a href="#domains">Domains</a></li>
+          <li><a href="#publications">Articles</a></li>
+          <li><a href="#values">About</a></li>
+          <li><a href="#vision">Mission</a></li>
+          <li><a href="#vision">Programs</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#community" onclick="openJoinModal()">Volunteer</a></li>
+          <li><a href="#publications">Open Access</a></li>
+          <li><a href="#values" onclick="openEthicsModal()">Ethics &amp; Safety</a></li>
+          <li><a href="mailto:help@psyconix.org">Contact</a></li>
+          <li><a href="#contact" onclick="openEthicsModal()">Privacy Policy</a></li>
+          <li><a href="#contact" onclick="openEthicsModal()">Terms of Use</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Connect With Us</h4>
+        <div class="footer-badges">
+          <a href="#community" class="footer-badge">WA</a>
+          <a href="#community" class="footer-badge">in</a>
+          <a href="#community" class="footer-badge">IG</a>
+          <a href="#community" class="footer-badge">FB</a>
+          <a href="https://github.com/psyconix_org1" target="_blank" rel="noopener" class="footer-badge">GH</a>
+          <a href="#community" class="footer-badge">YT</a>
+          <a href="#domains" class="footer-badge">SC</a>
+          <a href="#vision" class="footer-badge">FP</a>
+          <a href="#publications" class="footer-badge">FU</a>
+          <a href="#community" class="footer-badge">𝕏</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2024–2026 Psyconix Research Foundation. All Rights Reserved.</div>
+      <div>Powered by Psyconix Organization • Designed &amp; Developed by Ravi Kumar</div>
+    </div>
+  </footer>
+
+  <!-- Modal 1: Domain & Ethics Details -->
+  <div class="modal-backdrop" id="infoModal" onclick="closeModals(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="forceCloseModals()">✕</button>
+      <span class="section-eyebrow" id="modalEyebrow">Domain Overview</span>
+      <h3 class="section-title" id="modalTitle" style="font-size: 1.65rem;">Quantum Physics</h3>
+      <p id="modalBody" style="color: var(--text-secondary); font-size: 0.94rem; line-height: 1.7; margin-bottom: 1.25rem;"></p>
+      <div style="background: rgba(20, 184, 166, 0.08); border-left: 3px solid var(--accent-teal); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.84rem; color: #cbd5e1;">
+        <strong>Strict Ethical Commitment:</strong> All Psyconix research is non-commercial, 100% open access, and strictly prohibits any weaponization, environmental harm, or cruelty toward living beings.
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Quick Search (Ctrl+K) -->
+  <div class="modal-backdrop" id="searchModal" onclick="closeModals(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="forceCloseModals()">✕</button>
+      <span class="section-eyebrow">Psyconix Knowledge Base</span>
+      <h3 class="section-title" style="font-size: 1.4rem;">Search Domains &amp; Vision</h3>
+      <input type="text" id="searchInput" class="modal-input" placeholder="Type Quantum, Climate, Shelter, Ethics..." oninput="filterSearch()" />
+      <div id="searchResults" style="display: flex; flex-direction: column; gap: 0.5rem; max-height: 240px; overflow-y: auto;"></div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Join Community -->
+  <div class="modal-backdrop" id="joinModal" onclick="closeModals(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="forceCloseModals()">✕</button>
+      <span class="section-eyebrow">100% Free &amp; Open</span>
+      <h3 class="section-title" style="font-size: 1.5rem;">Join Psyconix Community</h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem;">
+        Connect with researchers, students, and compassionate volunteers working for humanity, animals, and Earth.
+      </p>
+      <form onsubmit="handleJoinSubmit(event)">
+        <input type="text" class="modal-input" placeholder="Your Full Name" required />
+        <input type="email" class="modal-input" placeholder="Your Email Address" required />
+        <input type="text" class="modal-input" placeholder="Area of Interest (e.g., Quantum, AI, Nature Walk, Volunteering)" />
+        <button type="submit" class="btn-primary" style="width: 100%; padding: 0.75rem;">Submit &amp; Connect</button>
+      </form>
+      <p id="joinFeedback" style="color: var(--accent-teal); font-size: 0.88rem; margin-top: 0.85rem; display: none;"></p>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    menuToggle.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('open');
+      menuToggle.textContent = mobileDrawer.classList.contains('open') ? '✕' : '☰';
+    });
+    function closeMobileMenu() {
+      mobileDrawer.classList.remove('open');
+      menuToggle.textContent = '☰';
+    }
+
+    // Domain Data & Modals
+    const domainDetails = {
+      quantum: {
+        eyebrow: "Domain 01 • Fundamental Physics",
+        title: "Quantum Physics",
+        body: "Investigating wave-particle duality, quantum entanglement, non-locality, and how fundamental physical laws connect consciousness and matter across the universe—published openly for students and independent thinkers worldwide."
+      },
+      ai: {
+        eyebrow: "Domain 02 • Ethical Computation",
+        title: "Artificial Intelligence",
+        body: "Developing transparent, open-source AI architectures designed strictly for ecological restoration, accessible education, and human welfare—free from commercial exploitation or surveillance."
+      },
+      biotech: {
+        eyebrow: "Domain 03 • Life-Affirming Bioethics",
+        title: "Biotechnology",
+        body: "Exploring non-violent biological innovation, sustainable agriculture, and cellular resilience while upholding absolute respect for all sentient organisms and natural ecosystems."
+      },
+      climate: {
+        eyebrow: "Domain 04 • Planetary Stewardship",
+        title: "Climate Science",
+        body: "Monitoring atmospheric carbon, freshwater health, and regional climate shifts to build practical, community-driven solutions against pollution and global warming."
+      },
+      biodiversity: {
+        eyebrow: "Domain 05 • Ecological Kinship",
+        title: "Biodiversity",
+        body: "Documenting and protecting birds, insects, wildlife, and native flora. Every creature is a vital thread in Earth's living tapestry and deserves safe habitat and coexistence."
+      },
+      biology: {
+        eyebrow: "Domain 06 • Holistic Health",
+        title: "Human Biology",
+        body: "Studying human physiology, immunology, natural plant-based nutrition, circadian rhythms, and contemplative mental clarity to foster disease prevention and inner peace."
+      },
+      social: {
+        eyebrow: "Domain 07 • Compassionate Action",
+        title: "Social Impact",
+        body: "Translating scientific inquiry into direct humanitarian relief: free education, community kitchens, safe shelters, and universal brotherhood beyond borders."
+      }
+    };
+
+    function openDomainModal(key) {
+      const data = domainDetails[key];
+      document.getElementById('modalEyebrow').textContent = data.eyebrow;
+      document.getElementById('modalTitle').textContent = data.title;
+      document.getElementById('modalBody').textContent = data.body;
+      document.getElementById('infoModal').classList.add('active');
+    }
+
+    function openEthicsModal() {
+      document.getElementById('modalEyebrow').textContent = "Foundation Charter • Since 2024";
+      document.getElementById('modalTitle').textContent = "Research Ethics, Privacy & Terms";
+      document.getElementById('modalBody').textContent = "Psyconix Research Foundation operates on selfless service, zero commercial profit, and complete protection of user privacy. All funds and efforts are reinvested into open science, biodiversity conservation, free food, and shelter initiatives.";
+      document.getElementById('infoModal').classList.add('active');
+    }
+
+    function openJoinModal() {
+      document.getElementById('joinFeedback').style.display = 'none';
+      document.getElementById('joinModal').classList.add('active');
+    }
+
+    function openSearchModal() {
+      document.getElementById('searchModal').classList.add('active');
+      document.getElementById('searchInput').focus();
+      filterSearch();
+    }
+
+    function closeModals(e) {
+      if (e.target.classList.contains('modal-backdrop')) forceCloseModals();
+    }
+
+    function forceCloseModals() {
+      document.querySelectorAll('.modal-backdrop').forEach(m => m.classList.remove('active'));
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openSearchModal();
+      } else if (e.key === 'Escape') {
+        forceCloseModals();
+      }
+    });
+
+    function filterSearch() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      const container = document.getElementById('searchResults');
+      container.innerHTML = '';
+      Object.entries(domainDetails).forEach(([key, item]) => {
+        if (item.title.toLowerCase().includes(q) || item.body.toLowerCase().includes(q)) {
+          const btn = document.createElement('div');
+          btn.style.cssText = "padding:0.7rem; border:1px solid rgba(148,163,184,0.15); border-radius:8px; cursor:pointer; background:#060d18;";
+          btn.innerHTML = `<div style="color:#14b8a6; font-size:0.75rem;">${item.eyebrow}</div><div style="color:#fff; font-weight:600;">${item.title}</div>`;
+          btn.onclick = () => { forceCloseModals(); openDomainModal(key); };
+          container.appendChild(btn);
+        }
+      });
+    }
+
+    function handleJoinSubmit(e) {
+      e.preventDefault();
+      const fb = document.getElementById('joinFeedback');
+      fb.textContent = "Thank you for joining Psyconix Research Foundation! You can also reach us anytime at help@psyconix.org.";
+      fb.style.display = 'block';
+      e.target.reset();
+    }
+
+    // ==========================================
+    // 4 REAL-TIME HTML5 CANVAS SIMULATIONS
+    // ==========================================
+    function setupCanvas(id) {
+      const canvas = document.getElementById(id);
+      const ctx = canvas.getContext('2d');
+      function resize() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        canvas.width = rect.width * window.devicePixelRatio;
+        canvas.height = rect.height * window.devicePixelRatio;
+        ctx.setTransform(window.devicePixelRatio, 0, 0, window.devicePixelRatio, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+      return { canvas, ctx };
+    }
+
+    // 01: Atomic Motion Simulation
+    (function initAtom() {
+      const { canvas, ctx } = setupCanvas('canvasAtom');
+      let t = 0;
+      function draw() {
+        const w = canvas.width / window.devicePixelRatio;
+        const h = canvas.height / window.devicePixelRatio;
+        ctx.fillStyle = 'rgba(4, 8, 17, 0.22)';
+        ctx.fillRect(0, 0, w, h);
+
+        const cx = w / 2, cy = h / 2 - 12;
+        const rx = Math.min(w * 0.34, 130), ry = Math.min(h * 0.14, 46);
+
+        // Nucleus glow
+        const grad = ctx.createRadialGradient(cx, cy, 2, cx, cy, 24);
+        grad.addColorStop(0, '#fb923c');
+        grad.addColorStop(0.5, 'rgba(239, 68, 68, 0.45)');
+        grad.addColorStop(1, 'transparent');
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(cx, cy, 24, 0, Math.PI * 2);
+        ctx.fill();
+
+        const angles = [0, Math.PI / 3, -Math.PI / 3];
+        const colors = ['#f97316', '#a855f7', '#ec4899'];
+
+        angles.forEach((ang, idx) => {
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.rotate(ang);
+
+          // Orbit ring
+          ctx.strokeStyle = 'rgba(249, 115, 22, 0.22)';
+          ctx.lineWidth = 1.2;
+          ctx.beginPath();
+          ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2);
+          ctx.stroke();
+
+          // Electron
+          const eAng = t * (1.8 + idx * 0.25) + idx * 2.1;
+          const ex = Math.cos(eAng) * rx;
+          const ey = Math.sin(eAng) * ry;
+
+          ctx.fillStyle = colors[idx];
+          ctx.shadowColor = colors[idx];
+          ctx.shadowBlur = 12;
+          ctx.beginPath();
+          ctx.arc(ex, ey, 4, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        });
+
+        t += 0.02;
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+
+    // 02: 3D Rotating DNA Helix Simulation
+    (function initDNA() {
+      const { canvas, ctx } = setupCanvas('canvasDNA');
+      let t = 0;
+      function draw() {
+        const w = canvas.width / window.devicePixelRatio;
+        const h = canvas.height / window.devicePixelRatio;
+        ctx.fillStyle = '#051024';
+        ctx.fillRect(0, 0, w, h);
+
+        const count = 26;
+        const spacing = w / (count + 2);
+        const cy = h * 0.46;
+        const amp = Math.min(h * 0.24, 65);
+
+        for (let i = 0; i < count; i++) {
+          const x = spacing * (i + 1.5);
+          const phase = i * 0.35 + t;
+          const y1 = cy + Math.sin(phase) * amp;
+          const y2 = cy + Math.sin(phase + Math.PI) * amp;
+          const depth1 = (Math.cos(phase) + 1) / 2;
+          const depth2 = (Math.cos(phase + Math.PI) + 1) / 2;
+
+          // Base pair rung
+          ctx.strokeStyle = 'rgba(56, 189, 248, 0.25)';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(x, y1);
+          ctx.lineTo(x, y2);
+          ctx.stroke();
+
+          // Strand 1 node
+          ctx.fillStyle = `rgba(226, 232, 240, ${0.35 + depth1 * 0.65})`;
+          ctx.beginPath();
+          ctx.arc(x, y1, 2.5 + depth1 * 3, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Strand 2 node
+          ctx.fillStyle = `rgba(45, 212, 191, ${0.35 + depth2 * 0.65})`;
+          ctx.beginPath();
+          ctx.arc(x, y2, 2.5 + depth2 * 3, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        t += 0.03;
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+
+    // 03: Neural Network Real-Time Learning Simulation
+    (function initNeural() {
+      const { canvas, ctx } = setupCanvas('canvasNeural');
+      const nodes = Array.from({ length: 28 }, (_, i) => ({
+        rx: (i % 7) / 6,
+        ry: Math.floor(i / 7) / 3,
+        offset: Math.random() * Math.PI * 2
+      }));
+      let t = 0;
+
+      function draw() {
+        const w = canvas.width / window.devicePixelRatio;
+        const h = canvas.height / window.devicePixelRatio;
+        ctx.fillStyle = '#040914';
+        ctx.fillRect(0, 0, w, h);
+
+        const padX = w * 0.12, padY = h * 0.18;
+        const pts = nodes.map(n => ({
+          x: padX + n.rx * (w - padX * 2) + Math.sin(t + n.offset) * 8,
+          y: padY + n.ry * (h * 0.62) + Math.cos(t + n.offset) * 8
+        }));
+
+        // Synaptic connections
+        for (let i = 0; i < pts.length; i++) {
+          for (let j = i + 1; j < pts.length; j++) {
+            const dist = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+            if (dist < 115) {
+              ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - dist / 115) * 0.35})`;
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.moveTo(pts[i].x, pts[i].y);
+              ctx.lineTo(pts[j].x, pts[j].y);
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Nodes
+        pts.forEach((p, idx) => {
+          const active = Math.sin(t * 2 + idx) > 0.65;
+          ctx.fillStyle = active ? '#fb923c' : '#38bdf8';
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, active ? 3.8 : 2.5, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        t += 0.025;
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+
+    // 04: Rotating Planet Earth Simulation
+    (function initEarth() {
+      const { canvas, ctx } = setupCanvas('canvasEarth');
+      let rot = 0;
+      function draw() {
+        const w = canvas.width / window.devicePixelRatio;
+        const h = canvas.height / window.devicePixelRatio;
+        ctx.fillStyle = '#030710';
+        ctx.fillRect(0, 0, w, h);
+
+        const cx = w / 2, cy = h * 0.45;
+        const r = Math.min(w, h) * 0.27;
+
+        // Atmospheric halo
+        const halo = ctx.createRadialGradient(cx, cy, r * 0.85, cx, cy, r * 1.35);
+        halo.addColorStop(0, 'rgba(56, 189, 248, 0.32)');
+        halo.addColorStop(1, 'transparent');
+        ctx.fillStyle = halo;
+        ctx.beginPath();
+        ctx.arc(cx, cy, r * 1.35, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Planet sphere shading
+        const sphere = ctx.createRadialGradient(cx + r * 0.35, cy - r * 0.25, r * 0.1, cx, cy, r);
+        sphere.addColorStop(0, '#38bdf8');
+        sphere.addColorStop(0.55, '#0369a1');
+        sphere.addColorStop(1, '#020617');
+        ctx.fillStyle = sphere;
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Rotating longitude & latitude lines
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.clip();
+
+        ctx.strokeStyle = 'rgba(186, 230, 253, 0.22)';
+        ctx.lineWidth = 1;
+
+        for (let i = -2; i <= 2; i++) {
+          const ly = cy + (i / 3) * r;
+          const lw = Math.sqrt(Math.max(0, r * r - (ly - cy) * (ly - cy)));
+          ctx.beginPath();
+          ctx.moveTo(cx - lw, ly);
+          ctx.lineTo(cx + lw, ly);
+          ctx.stroke();
+        }
+
+        for (let i = 0; i < 6; i++) {
+          const a = rot + (i * Math.PI) / 6;
+          const rx = Math.abs(Math.cos(a)) * r;
+          ctx.beginPath();
+          ctx.ellipse(cx, cy, rx, r, 0, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        rot += 0.008;
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+  </script>
+</body>
+</html>
